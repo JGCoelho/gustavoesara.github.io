@@ -18,15 +18,13 @@
 
   <link rel="icon" href="images/icon_flower.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
+  <script src="js/motion.js" defer></script>
 </head>
 
 <body
   class="relative overflow-x-hidden text-[#6B6228]"
   style="background-color: #F7F0E8;"
 >
-
-  <!-- Overlay -->
-  <div class="absolute inset-0 bg-[#F7F0E8]/20 pointer-events-none z-0"></div>
 
   <!-- Floral Decorations -->
   <img
@@ -67,10 +65,6 @@
           Informações
         </a>
 
-        <a href="#presentes" class="hover:opacity-60 transition">
-          Presentes
-        </a>
-
         <a href="#rsvp" class="hover:opacity-60 transition">
           RSVP
         </a>
@@ -85,7 +79,7 @@
       class="min-h-screen flex items-center justify-center px-6 pt-24"
     >
 
-      <div class="max-w-4xl text-center">
+      <div class="max-w-4xl text-center reveal">
 
         <p class="uppercase tracking-[0.35em] text-sm text-[#8A8250] mb-10">
           Nosso Casamento
@@ -102,8 +96,7 @@
 
         <p class="text-lg md:text-2xl text-[#7A7340] mb-14 leading-relaxed max-w-3xl mx-auto">
           Estamos muito felizes em celebrar este momento com vocês.
-          Criamos esta página para compartilhar informações do casamento
-          e nossa lista de presentes.
+          Criamos esta página para compartilhar as informações do casamento.
         </p>
 
 
@@ -113,18 +106,29 @@
     </section>
 
     <!-- Informações -->
-    <section id="informacoes" class="py-32 px-6">
+    <section
+      id="informacoes"
+      class="py-32 px-6"
+    >
 
       <div class="container-custom max-w-5xl mx-auto">
 
-        <h2 class="text-5xl mb-20 text-center">
+        <h2 class="text-5xl mb-20 text-center reveal">
           Informações
         </h2>
 
-        <!-- Data + Horário -->
+        <!-- Local + Data + Horário -->
         <div
-          class="bg-[#FBF6F0] rounded-3xl p-8 md:p-10 mb-12 shadow-[0_10px_40px_rgba(107,98,40,0.06)]"
+          class="bg-[#FBF6F0] rounded-3xl p-8 md:p-10 mb-12 shadow-[0_10px_40px_rgba(107,98,40,0.06)] reveal"
         >
+
+          <h3 class="text-3xl md:text-4xl mb-3 text-center">
+            Local
+          </h3>
+
+          <p class="text-xl md:text-2xl text-[#7A7340] mb-10 text-center leading-relaxed">
+            Rua Dois, número 96 -- Capim, Governador Valadares
+          </p>
 
           <div class="flex flex-col md:flex-row md:items-center md:justify-center gap-10 md:gap-20 text-center">
 
@@ -156,32 +160,19 @@
 
         </div>
 
-        <!-- Local -->
+        <!-- Mapa -->
         <div
-          class="bg-[#FBF6F0] rounded-3xl p-8 md:p-10 shadow-[0_10px_40px_rgba(107,98,40,0.06)]"
+          class="rounded-3xl overflow-hidden shadow-[0_10px_40px_rgba(107,98,40,0.06)] reveal"
         >
 
-          <h3 class="text-3xl mb-4 text-center">
-            Local
-          </h3>
-
-          <p class="text-lg text-[#7A7340] mb-8 text-center">
-            Rua Dois, número 96 -- Capim, Governador Valadares
-          </p>
-
-          <div class="rounded-3xl overflow-hidden shadow-lg">
-
-            <iframe
-              src="https://maps.google.com/?q=-18°49'49.9,-41°52'50.9&output=embed"
-              width="100%"
-              height="400"
-              style="border:0;"
-              allowfullscreen=""
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-            ></iframe>
-
-          </div>
+          <iframe
+            src="https://maps.google.com/?q=-18°49'49.9,-41°52'50.9&output=embed"
+            class="w-full aspect-square block"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
 
         </div>
 
@@ -189,31 +180,13 @@
 
     </section>
 
-    <!-- Presentes -->
+    <!-- RSVP -->
     <section
-      id="presentes"
-      class="py-28 px-6 bg-[#FBF6F0]"
+      id="rsvp"
+      class="py-32 px-6"
     >
 
-      <div class="max-w-6xl mx-auto">
-
-        <h2 class="text-5xl mb-20 text-center">
-          Lista de Presentes
-        </h2>
-
-        <div
-          id="presentes-grid"
-          class="grid md:grid-cols-3 gap-10"
-        ></div>
-
-      </div>
-
-    </section>
-
-    <!-- RSVP -->
-    <section id="rsvp" class="py-32 px-6">
-
-      <div class="max-w-3xl mx-auto text-center">
+      <div class="max-w-3xl mx-auto text-center reveal">
 
         <h2 class="text-5xl mb-10">
           Confirmação de Presença
@@ -238,99 +211,6 @@
     </section>
 
   </div>
-
-  <!-- Modal PIX -->
-<div id="modal-pix" class="hidden fixed inset-0 z-50 flex items-center justify-center px-6 py-6 overflow-hidden">
-
-  <!-- Overlay -->
-  <div id="overlay" class="absolute inset-0 bg-black/40 backdrop-blur-sm z-40 pointer-events-auto"></div>
-
-  <!-- Modal Card -->
-  <div class="modal-card relative z-50">
-
-    <!-- Fechar -->
-    <button
-      id="fechar-modal"
-      class="absolute top-5 right-5 text-2xl text-[#7A7340] hover:opacity-60 transition"
-    >
-      ×
-    </button>
-
-    <!-- ========================= -->
-    <!-- ETAPA 1 -->
-    <!-- ========================= -->
-
-    <div id="etapa-reserva">
-
-      <h2 class="text-4xl mb-6">
-        Tem certeza?
-      </h2>
-
-      <p class="text-[#7A7340] mb-8 leading-relaxed">
-        Ao reservar este presente, ele ficará <b>indisponível para outras pessoas.</b>
-      </p>
-
-      <div class="flex flex-col gap-4">
-
-        <!-- CANCELAR -->
-        <button
-          id="cancelar-modal"
-          class="w-full bg-red-200 text-red-800 py-4 rounded-xl hover:bg-red-300 transition"
-        >
-          <b>Cancelar</b>
-        </button>
-
-        <!-- RESERVAR -->
-        <button
-          id="reservar-presente"
-          class="w-full bg-[#6B6228] text-white py-4 rounded-xl hover:bg-[#5A5322] transition"
-        >
-          Reservar presente
-        </button>
-
-      </div>
-
-    </div>
-
-    <!-- ========================= -->
-    <!-- ETAPA 2 -->
-    <!-- ========================= -->
-
-    <div id="etapa-pix" class="hidden">
-      <p class="text-[#7A7340] mb-8 leading-relaxed">
-        Escaneie o QR Code abaixo ou copie o código PIX.
-      </p>
-
-      <!-- QR CODE -->
-      <div class="bg-[#F7F0E8] rounded-2xl p-6 mb-8 flex justify-center">
-        <div id="qrcode"></div>
-      </div>
-
-      <!-- PIX COPIA E COLA -->
-      <div
-        id="pix-code"
-        class="bg-[#F7F0E8] rounded-2xl p-4 mb-6 break-all text-sm"
-      >
-      </div>
-
-      <!-- COPIAR -->
-      <button
-        id="copiar-pix"
-        class="w-full bg-[#6B6228] text-white py-4 rounded-xl hover:bg-[#5A5322] transition"
-      >
-        Copiar código PIX
-      </button>
-
-    </div>
-
-  </div>
-
-</div>
-
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-  <script src="js/pix.js"></script>
-  <script src="js/script.js"></script>
 
 </body>
 </html>
