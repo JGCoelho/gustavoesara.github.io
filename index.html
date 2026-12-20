@@ -19,6 +19,7 @@
   <link rel="icon" href="images/icon_flower.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <script src="js/motion.js" defer></script>
+  <script src="js/copy.js" defer></script>
 </head>
 
 <body
@@ -86,20 +87,54 @@
         </p>
 
         <img
-          src="images/logo.png"
-          class="w-56 md:w-72 mx-auto mb-16 opacity-90 transition duration-300"
+          src="images/logo-transparente.png"
+          class="w-72 md:w-96 mx-auto mb-16 opacity-90 transition duration-300"
         >
 
         <h1 class="text-5xl md:text-8xl mb-10 leading-[1.1]">
           Sara & Gustavo
         </h1>
 
-        <p class="text-lg md:text-2xl text-[#7A7340] mb-14 leading-relaxed max-w-3xl mx-auto">
-          Estamos muito felizes em celebrar este momento com vocês.
-          Criamos esta página para compartilhar as informações do casamento.
+        <div class="portrait-ring w-72 md:w-96 mx-auto mb-12">
+          <img
+            src="images/nossas-maos.png"
+            alt="Nossas mãos"
+            class="w-full aspect-square object-cover rounded-full block"
+          >
+        </div>
+
+        <p class="text-base md:text-xl text-[#7A7340] mb-12 leading-relaxed max-w-3xl mx-auto">
+          Com o coração repleto de gratidão pela caminhada que nos trouxe até aqui
+          e pelo carinho de cada pessoa que faz parte da nossa história, convidamos
+          você para celebrar o início de um novo capítulo em nossas vidas.
         </p>
 
+        <div class="grid grid-cols-2 gap-6 md:gap-16 mb-10 text-base md:text-lg leading-relaxed">
 
+          <div>
+            <p>Pedro José dos Santos</p>
+            <p>Rogéria Oliveira Santos</p>
+          </div>
+
+          <div>
+            <p>José Coelho</p>
+            <p>Rivone Batista de Almeida Coelho</p>
+          </div>
+
+        </div>
+
+        <p class="text-base md:text-xl text-[#7A7340] mb-5">
+          convidam para a cerimônia do casamento de seus filhos
+        </p>
+
+        <p class="text-xl md:text-3xl mb-10 leading-relaxed">
+          Sara Hanna Oliveira Santos e José Gustavo Coelho
+        </p>
+
+        <p class="text-sm md:text-base italic text-[#7A7340] leading-relaxed max-w-2xl mx-auto mb-8">
+          "Acima de tudo, porém, revistam-se do amor que é o elo perfeito"
+          — Colossenses 3:14
+        </p>
 
       </div>
 
@@ -119,7 +154,7 @@
 
         <!-- Local + Data + Horário -->
         <div
-          class="bg-[#FBF6F0] rounded-3xl p-8 md:p-10 mb-12 shadow-[0_10px_40px_rgba(107,98,40,0.06)] reveal"
+          class="relative bg-[#FBF6F0] rounded-3xl p-8 md:p-10 pb-16 md:pb-16 mb-12 soft-frame reveal"
         >
 
           <h3 class="text-3xl md:text-4xl mb-3 text-center">
@@ -158,11 +193,35 @@
 
           </div>
 
+          <button
+            id="copiar-info"
+            type="button"
+            class="copy-info-btn"
+            aria-label="Copiar informações do evento"
+            title="Copiar informações"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="w-5 h-5"
+              aria-hidden="true"
+            >
+              <rect x="9" y="9" width="12" height="12" rx="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span class="copy-feedback" role="status" aria-live="polite">Copiado!</span>
+          </button>
+
         </div>
 
         <!-- Mapa -->
         <div
-          class="rounded-3xl overflow-hidden shadow-[0_10px_40px_rgba(107,98,40,0.06)] reveal"
+          class="rounded-3xl overflow-hidden soft-frame reveal"
         >
 
           <iframe
