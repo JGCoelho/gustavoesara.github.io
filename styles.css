@@ -8,6 +8,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -24,6 +25,11 @@ body {
   inset: 0;
   z-index: 30;
   pointer-events: none;
+  transform: translate3d(0, 0, 0);
+  -webkit-transform: translate3d(0, 0, 0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  will-change: transform;
   background: radial-gradient(
     ellipse at center,
     transparent 50%,
@@ -114,7 +120,6 @@ section + section::before {
   transform: translateY(32px);
   transition: opacity 0.9s cubic-bezier(0.4, 0, 0.2, 1),
     transform 0.9s cubic-bezier(0.4, 0, 0.2, 1);
-  will-change: opacity, transform;
 }
 
 .motion-ready .reveal.is-visible {
