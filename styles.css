@@ -1,9 +1,21 @@
+@font-face {
+  font-family: 'Romance Delighter';
+  src: url('fonts/romance-delighter.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
   font-family: 'Inter', sans-serif;
+}
+
+.font-romance {
+  font-family: 'Romance Delighter', cursive;
 }
 
 /* Vignette suave nas bordas */
